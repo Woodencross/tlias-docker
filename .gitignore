@@ -1,0 +1,6 @@
+log*
+mysql/conf*
+mysql/data*
+*.DS_Store
+*.env.backup
+*.tar.gz
